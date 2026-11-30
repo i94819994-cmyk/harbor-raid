@@ -1,0 +1,1 @@
+GitHub Pages 배포: ZIP 압축을 풀고 index.html, manifest.webmanifest, sw.js, icon-192.png, icon-512.png를 저장소 루트에 업로드합니다. Settings > Pages > Deploy from a branch > main / (root) > Save. 배포 URL을 갤럭시 Chrome 또는 삼성 인터넷에서 열고 홈 화면 설치를 선택합니다. 최초 온라인 실행 및 캐시 준비 후 오프라인 테스트를 합니다. 기존 저장 데이터는 동일 출처에서만 유지됩니다. 실제 기기 검증은 미완료입니다.
